@@ -1,0 +1,61 @@
+====================================================================
+DATA QUALITY VALIDATION REPORT
+====================================================================
+Input file : sample_data.csv
+Rows read  : 40
+
+Rule                                    Checked  Passed  Failed
+--------------------------------------------------------------------
+Missing mandatory fields                     40      36       4
+Duplicate record keys                        40      37       3
+Email format (customers)                     20      17       3
+Country code format                          39      37       2
+Sales org reference check                    39      37       2
+Material group reference check               20      18       2
+Price & currency validity                    20      16       4
+Tax ID format                                20      19       1
+--------------------------------------------------------------------
+Rows with at least one failure: 21 of 40
+Clean rows                     : 19 of 40
+
+SAMPLE FAILING ROWS (up to 5 per rule)
+--------------------------------------------------------------------
+
+[Missing mandatory fields]
+  row   7  CUST-1005     missing mandatory field(s): name
+  row  12  CUST-1010     missing mandatory field(s): country_code
+  row  13  CUST-1011     missing mandatory field(s): sales_org
+  row  35  MAT-2013      missing mandatory field(s): name
+
+[Duplicate record keys]
+  row   6  CUST-1001     duplicate record_id, first seen on row 2
+  row  21  CUST-1003     duplicate record_id, first seen on row 4
+  row  26  MAT-2001      duplicate record_id, first seen on row 22
+
+[Email format (customers)]
+  row  10  CUST-1008     invalid email format: 'not-an-email'
+  row  11  CUST-1009     customer email is missing
+  row  17  CUST-1015     invalid email format: 'buyer@@northgate.com'
+
+[Country code format]
+  row   9  CUST-1007     country_code 'usa' is not 2 uppercase letters
+  row  34  MAT-2012      country_code 'us' is not 2 uppercase letters
+
+[Sales org reference check]
+  row   8  CUST-1006     sales_org '5000' not in reference set ['1000', '2000', '3000', '4000']
+  row  36  MAT-2014      sales_org '9999' not in reference set ['1000', '2000', '3000', '4000']
+
+[Material group reference check]
+  row  27  MAT-2005      material_group 'METAL' not in reference set ['FG', 'PACK', 'RAW', 'SPARE']
+  row  28  MAT-2006      material_group is missing
+
+[Price & currency validity]
+  row  29  MAT-2007      unit_price '-3.00' is not positive
+  row  30  MAT-2008      unit_price '0' is not positive
+  row  31  MAT-2009      unit_price 'abc' is not a number
+  row  32  MAT-2010      currency 'XXX' not in reference set ['EUR', 'GBP', 'INR', 'USD']
+
+[Tax ID format]
+  row  14  CUST-1012     tax_id 'TAX!@#99' is not 8-15 alphanumeric characters
+
+End of report.

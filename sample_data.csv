@@ -1,0 +1,41 @@
+record_id,record_type,name,sales_org,country_code,email,tax_id,material_group,unit_price,currency
+CUST-1001,customer,Acme Retail Group,1000,US,orders@acmeretail.com,US12345678,,,
+CUST-1002,customer,BrightMart Stores,2000,US,purchasing@brightmart.com,US23456789,,,
+CUST-1003,customer,Corner Grocers LLC,3000,US,info@cornergrocers.com,US34567890,,,
+CUST-1004,customer,Delta Foods Inc,4000,CA,contact@deltafoods.ca,CA45678901,,,
+CUST-1001,customer,Acme Retail Group,1000,US,orders@acmeretail.com,US12345678,,,
+CUST-1005,customer,,1000,US,someone@noname.com,US56789012,,,
+CUST-1006,customer,Everline Traders,5000,US,sales@everline.com,US67890123,,,
+CUST-1007,customer,Fresh Valley Markets,2000,usa,hello@freshvalley.com,US78901234,,,
+CUST-1008,customer,Golden Gate Distributors,3000,US,not-an-email,US89012345,,,
+CUST-1009,customer,Harbor View Retail,1000,US,,US90123456,,,
+CUST-1010,customer,Inland Empire Stores,2000,,team@inlandstores.com,US01234567,,,
+CUST-1011,customer,Juniper Wholesale,,US,ops@juniperwholesale.com,US11223344,,,
+CUST-1012,customer,Keystone Food Service,4000,US,orders@keystonefs.com,TAX!@#99,,,
+CUST-1013,customer,Lakeside Markets,1000,US,contact@lakesidemkts.com,US33445566,,,
+CUST-1014,customer,Metro Cash and Carry,3000,MX,ventas@metrocash.mx,MX44556677,,,
+CUST-1015,customer,Northgate Retailers,2000,US,buyer@@northgate.com,US55667788,,,
+CUST-1016,customer,Ocean Breeze Foods,1000,US,info@oceanbreeze.com,US66778899,,,
+CUST-1017,customer,Pioneer Grocery Co,4000,US,orders@pioneergrocery.com,US77889900,,,
+CUST-1018,customer,QuickStop Convenience,3000,US,support@quickstop.com,US88990011,,,
+CUST-1003,customer,Corner Grocers LLC,3000,US,info@cornergrocers.com,US34567890,,,
+MAT-2001,material,Steel Bracket 50mm,1000,US,,,RAW,12.50,USD
+MAT-2002,material,Corrugated Box Large,1000,US,,,PACK,1.75,USD
+MAT-2003,material,Finished Widget A,2000,US,,,FG,49.99,USD
+MAT-2004,material,Spare Motor Unit,3000,US,,,SPARE,210.00,USD
+MAT-2001,material,Steel Bracket 50mm,1000,US,,,RAW,12.50,USD
+MAT-2005,material,Aluminium Sheet 2mm,1000,US,,,METAL,30.00,USD
+MAT-2006,material,Plastic Resin Pellets,2000,US,,,,8.25,USD
+MAT-2007,material,Glass Bottle 500ml,2000,US,,,PACK,-3.00,USD
+MAT-2008,material,Rubber Gasket Set,3000,US,,,RAW,0,USD
+MAT-2009,material,Copper Wire Coil,1000,US,,,RAW,abc,USD
+MAT-2010,material,Cardboard Divider,4000,US,,,PACK,0.45,XXX
+MAT-2011,material,Finished Gadget B,2000,US,,,FG,89.00,EUR
+MAT-2012,material,Wooden Pallet Standard,1000,us,,,PACK,15.00,USD
+MAT-2013,material,,3000,US,,,RAW,22.00,USD
+MAT-2014,material,Stainless Bolt M8,9999,US,,,RAW,0.85,USD
+MAT-2015,material,Ceramic Tile Gloss,4000,US,,,FG,27.30,USD
+MAT-2016,material,Industrial Adhesive 5L,2000,US,,,RAW,64.00,USD
+MAT-2017,material,Foam Insert Custom,3000,US,,,PACK,2.10,GBP
+MAT-2018,material,Nylon Strap 25mm,1000,IN,,,RAW,3.60,INR
+MAT-2019,material,Paint Primer White 10L,2000,US,,,FG,38.75,USD
