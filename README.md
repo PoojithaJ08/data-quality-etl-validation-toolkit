@@ -16,6 +16,20 @@ So before any load, I profile the extract and run a fixed validation rule set. T
 
 This project runs **end to end**: a CSV extract goes in (`sample_data.csv`), the full rule set is applied by `dq_toolkit.py`, and a finished validation report comes out (`sample-output.txt` is the actual output of a real run — counts checked / passed / failed per rule, with sample failing rows). Input → rules → report, nothing in between is mocked. The companion script `jira-splunk-extraction.py` covers the step *before* the extract exists: pulling source data out of Jira and Splunk via their REST APIs into CSVs that a validation flow like this one can consume.
 
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Source CSV Extract] --> C[Validation Rules Engine - dq_toolkit]
+    B[Jira and Splunk REST Extraction] --> C
+    C --> D[Clean Rows]
+    C --> E[Defect Report - Counts and Sample Failing Rows]
+    D --> F[Pre-load Sign-off]
+    E --> F
+```
+
+The rules engine checks: missing mandatory fields, duplicate keys, format checks for email and country and tax ID, reference checks for sales org and material group, and price and currency validity.
+
 ## What it demonstrates
 
 - **Data cleansing & validation rules** — missing mandatory fields, duplicate keys, format checks (email, country code, tax ID), and referential gaps (sales org and material group checked against reference sets, price/currency validity)
